@@ -1,0 +1,59 @@
+Summary
+
+Senior React / React Native Engineer with 9+ years of experience building scalable web and mobile applications.
+Strong expertise in TypeScript, React, and React Native, with a focus on performance optimization, architecture design, and complex feature development.
+3+ years of experience leading development team, driving technical decisions, improving code quality, and optimizing delivery processes.
+
+Core skills and achievements
+
+• 9+ years of experience in JavaScript development, including React and React Native
+• Strong expertise in React, React Native, TypeScript
+• Led a team of 4 developers and contributed to technical decision-making
+• Improved application stability by reducing Android crashes by 80%
+• Extensive experience with payment integrations (Stripe, Nuvei, Cybersource, NMI, Paragon)
+• Experience integrating native modules for hardware interaction (Bluetooth, card readers)
+• Built high-performance UI and optimized rendering for large data sets
+• Experience with real-time features (WebSockets) and Firebase (push notifications, auth)
+• Tools: Redux, Reanimated, Jest, React Testing Library, Fastlane, Gradle, EAS, CI/CD
+
+Experience
+
+Company1 — JavaScript Developer, November 2019 – October 2025
+• Led a team of 4 React Native developers, improving code quality and delivery processes
+• Designed and optimized application architecture, improving performance and scalability
+• Reduced Android background crashes by 80% through lifecycle debugging and fixes
+• Integrated payments with multiple payment providers (Nuvei, Stripe, Cybersource, NMI, Paragon), handling complex payment flows
+• Integrated native modules (Java, Objective-C) for hardware interaction (card readers via Bluetooth and physical ports)
+• Developed complex UI features, including scheduling systems and large list rendering optimizations
+• Built reusable components using React and TypeScript
+• Developed web-related features using React and TypeScript (UI components, internal tools)
+• Implemented real-time features using WebSockets
+• Integrated Firebase (push notifications, authentication)
+• Improved application reliability by introducing logging and monitoring systems
+• Managed releases (App Store / Google Play) and CI/CD processes
+
+Company2 — PHP Developer, June 2018 – October 2019
+• Developed backend services and APIs for a high-load platform
+• Implemented frontend features using JavaScript
+• Integrated third-party services and contributed to billing modules
+• Participated in refactoring legacy code and improving system performance
+
+Company3 — PHP Developer, March 2016 – May 2018
+• Developed backend functionality using PHP and Slim framework (JSON APIs)
+• Designed and implemented modules following project architecture
+• Supported team members through mentoring and knowledge sharing
+
+Languages
+
+Ukrainian — Native
+Russian — Native
+English — Advanced
+Polish — Intermediate
+
+Education
+
+Bachelor's Degree, Donetsk National Technical University, 2010
+Field of Study: Automated Systems Software
+
+I consent to the processing of my personal data for the purpose of recruitment for the position I have applied for.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji na aplikowane przeze mnie stanowisko.
