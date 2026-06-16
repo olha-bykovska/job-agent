@@ -4,17 +4,26 @@
   "description": "",
   "main": "dist/index.js",
   "scripts": {
-    "analyze": "tsx src/index.ts"
+    "cli": "tsx src/cli/index.ts",
+    "api": "tsx src/api/server.ts",
+    "bot": "tsx src/bot/index.ts",
+    "test": "vitest"
   },
   "dependencies": {
+    "cors": "^2.8.6",
     "dotenv": "^17.4.2",
-    "openai": "^6.39.0",
+    "express": "^5.2.1",
+    "openai": "^6.42.0",
+    "telegraf": "^4.16.3",
     "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
     "@types/node": "^25.9.1",
-    "tsx": "^4.22.3",
-    "typescript": "^5.9.3"
+    "tsx": "^4.22.4",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.8"
   },
   "private": true
 }
