@@ -16,14 +16,16 @@ AI-powered job application assistant built with React, Node.js, TypeScript and O
 - OpenAI API
 - Zod
 - Telegraf
-- React.JS frontend
+- React frontend
 - Vite
 - React
 - TanStack Query
 - Vitest
 
 ## How to run
-Copy .env.example to .env and fill in OPENAI_API_KEY value.
+Run `npm install` to install dependencies.  
+Copy .env.example to .env and fill in OPENAI_API_KEY value.  
+Do not commit real resumes or API keys.
 ### CLI mode:
 1. Run from the root directory:  
 `npm run cli -- --resume resumes/example-resume.txt --vacancy vacancies/example-vacancy.txt`  
@@ -44,3 +46,18 @@ Copy .env.example to .env and fill in OPENAI_API_KEY value.
 4. Paste your resume and vacancy text into the textareas and click 'Analyze'.
 5. See the output in your browser.  
 ![Web UI](docs/screenshots/web_ui_screenshot.png)
+
+## Data flow:
+                                   +----------------+    +----------------+
+                                   |       CLI      |    |   React UI     |
+                                   +----------------+    +----------------+
+                                            |                   |
+                                            v                   v
+             +---------------+     +----------------+     +--------------+
+             | Telegram Bot  | --> |     AI Agent   | <-- | Express API  |
+             +---------------+     +----------------+     +--------------+
+                                           |                    
+                                           v
+                                    +-------------+
+                                    | OpenAI API  |
+                                    +-------------+

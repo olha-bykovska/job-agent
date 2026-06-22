@@ -3,7 +3,7 @@ import OpenAI from "openai";
 
 const MAX_RETRIES = 3;
 /**
- * Analyzes a vacancy using OpenAI's GPT model.
+ * Analyzes a vacancy using OpenAI's GPT model. The core business logic of the application.
  *
  * @param resumeText User's resume text to compare against the vacancy.
  * @param vacancyText Vacancy text to analyze.
