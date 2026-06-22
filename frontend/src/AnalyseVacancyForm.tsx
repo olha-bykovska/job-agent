@@ -2,6 +2,9 @@ import { useMutation } from '@tanstack/react-query';
 import { analyzeVacancy } from './api/analyzeVacancy';
 import React, {useState} from "react";
 
+/**
+ * Form component for analyzing vacancies.
+ */
 export const AnalyseVacancyForm = () => {
     const [vacancyText, setVacancyText] = useState('');
     const [resumeText, setResumeText] = useState('');
@@ -66,11 +69,11 @@ export const AnalyseVacancyForm = () => {
             {mutation.error && <p className="error">Something went wrong: {mutation.error.message}</p>}
             {mutation.data && (
                 <div className="result-container">
-                    <h2>Match score: {mutation.data.matchScore}%</h2>
-                    <h2>Strong matches: {mutation.data.strongMatches.join(',')}</h2>
-                    <h2>Missing skills: {mutation.data.missingSkills.join(',')}</h2>
-                    <h2>Potential concerns: {mutation.data.potentialConcerns.join(',')}</h2>
-                    <h2>Risks to clarify: {mutation.data.risksToClarify.join(',')}</h2>
+                    <h2>Match score: </h2><p>{mutation.data.matchScore}%</p>
+                    <h2>Strong matches: </h2><p>{mutation.data.strongMatches.join(',')}</p>
+                    <h2>Missing skills: </h2><p>{mutation.data.missingSkills.join(',')}</p>
+                    <h2>Potential concerns: </h2><p>{mutation.data.potentialConcerns.join(',')}</p>
+                    <h2>Risks to clarify: </h2><p>{mutation.data.risksToClarify.join(',')}</p>
                     <h2>Cover letter draft:</h2>
                     <p>{mutation.data.coverLetter}</p>
                     <h2>Recruiter answers:</h2>

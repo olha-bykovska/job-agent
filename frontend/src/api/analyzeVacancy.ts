@@ -16,6 +16,11 @@ export type AnalyzeVacancyResponse = {
     risksToClarify: string[];
 };
 
+/**
+ * Sends a request to the backend API to analyze a vacancy.
+ *
+ * @param payload Request payload containing the vacancy text and resume text.
+ */
 export async function analyzeVacancy(
     payload: AnalyzeVacancyRequest
 ): Promise<AnalyzeVacancyResponse> {

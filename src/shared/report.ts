@@ -1,5 +1,11 @@
 import type { Analysis } from './schemas';
 
+/**
+ * Generates a markdown report from the analysis data.
+ *
+ * @param data The analysis data to include in the report.
+ * @returns A markdown string representing the report.
+ */
 export function generateMarkdownReport(data: Analysis): string {
     return `
 # Vacancy Analysis

@@ -3,6 +3,12 @@ export type CliArgs = {
     resumePath: string;
 };
 
+/**
+ * Parses command line arguments, getting the vacancy and resume paths.
+ *
+ * @param argv Command line arguments
+ * @returns Parsed CLI arguments
+ */
 export function parseCliArgs(argv: string[]): CliArgs {
     const vacancyIndex = argv.indexOf('--vacancy');
     const resumeIndex = argv.indexOf('--resume');

@@ -2,6 +2,12 @@ import {Analysis, AnalysisSchema} from "../shared/schemas";
 import OpenAI from "openai";
 
 const MAX_RETRIES = 3;
+/**
+ * Analyzes a vacancy using OpenAI's GPT model.
+ *
+ * @param resumeText User's resume text to compare against the vacancy.
+ * @param vacancyText Vacancy text to analyze.
+ */
 export const analyzeVacancy = async (
     resumeText: string,
     vacancyText: string
