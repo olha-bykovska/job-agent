@@ -12,7 +12,7 @@ export async function getVacancyFiles(inputPath: string): Promise<string[]> {
         const files = await fs.readdir(inputPath);
 
         return files
-            .filter(file => file.endsWith('.txt'))
+            .filter(file => file.toLowerCase().endsWith('.txt'))
             .map(file => path.join(inputPath, file));
     }
 
